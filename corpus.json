@@ -1,0 +1,11 @@
+{
+  "path": "maldives/national/caselaw",
+  "name": "Maldives: case law",
+  "language": "dv",
+  "kind": "judgments",
+  "history": "in-force",
+  "in_force_trailer": "In-force",
+  "corpus": "mv/national/caselaw",
+  "coverage": "5,553 decisions of the High Court of the Maldives, one file and one commit each, dated the day the Court's list gives",
+  "record_note": "Court decisions, not laws. Published by Lexifina for free, non-commercial public access, with the source named. The terms the decisions are reused under are in LICENSE."
+}
